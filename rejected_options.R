@@ -1,5 +1,7 @@
 # rejected_options.R
-# Purpose: record the options we checked and why they are weaker
+# Purpose: alternative research questions we tested and rejected
+#          before choosing care_options vs treatment as our final RQ.
+#          The final analysis is in Visualisation.R.
 library(tidyverse)
 df <- read_csv("survey.csv")
 print(table(df$remote_work, df$treatment))
