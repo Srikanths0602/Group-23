@@ -1,12 +1,16 @@
 # ============================================================
-  # data_check.R
-  # Purpose: load the dataset and check our main research question
-  # Main RQ: Is there a difference in the proportion of tech workers
-  #          who have sought mental health treatment between those
-  #          with and without a family history of mental illness?
-  # Independent variable: family_history (nominal: Yes/No)
-  # Dependent variable:   treatment      (nominal: Yes/No)
-  # ============================================================
+# data_check.R
+# Purpose: initial data checks for our ORIGINAL research question
+# NOTE: This RQ was replaced after the 19/11/2026 presentation as too
+#       basic. The final analysis is in Visualisation.R.
+#
+# Original RQ: Is there a difference in the proportion of survey
+#              respondents who have sought mental health treatment
+#              between those with and without a family history of
+#              mental illness?
+# Independent variable: family_history (nominal: Yes/No)
+# Dependent variable:   treatment      (nominal: Yes/No)
+# ============================================================
 
 library(tidyverse)
 
