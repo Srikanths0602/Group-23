@@ -29,7 +29,7 @@ print(colnames(df))
 df$year <- substr(as.character(df$Timestamp), 1, 4)
 print(table(df$year))
 
-# ---- Main research question: family_history vs treatment ----
+# ---- Original research question: family_history vs treatment ----
 # Check both variables only contain Yes/No
 print(unique(df$family_history))
 print(unique(df$treatment))
